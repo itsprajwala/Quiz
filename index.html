@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animals & Humans Quiz - Class 7</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="background">
+        <div class="animals-container" id="animalsContainer"></div>
+    </div>
+
+    <div class="quiz-container">
+        <div class="quiz-header">
+            <h1>🐾 Quiz Challenge 🐾</h1>
+            <p>Test your knowledge about Animals & Human Beings</p>
+        </div>
+
+        <div class="quiz-content">
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+            <p class="progress-text"><span id="currentQuestion">1</span> / <span id="totalQuestions">10</span></p>
+
+            <div id="quizBox" class="quiz-box">
+                <h2 id="questionText"></h2>
+                <div class="options-container" id="optionsContainer"></div>
+                <button id="nextBtn" class="next-btn" onclick="nextQuestion()" style="display:none;">Next Question</button>
+                <button id="submitBtn" class="submit-btn" onclick="submitQuiz()" style="display:none;">Submit Quiz</button>
+            </div>
+
+            <div id="resultsBox" class="results-box" style="display:none;">
+                <h2>Quiz Completed! 🎉</h2>
+                <div class="results-content">
+                    <p class="score">Your Score: <span id="finalScore">0</span> / <span id="totalScore">10</span></p>
+                    <p class="percentage" id="percentageDisplay">Percentage: <span id="percentageScore">0</span>%</p>
+                    <p id="resultMessage"></p>
+                    
+                    <div class="feedback-section">
+                        <h3>📋 Question Review</h3>
+                        <div id="feedbackContainer"></div>
+                    </div>
+                    
+                    <button onclick="restartQuiz()" class="restart-btn">Restart Quiz</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Audio elements for sound effects -->
+    <audio id="excellentSound" preload="auto">
+        <source src="data:audio/wav;base64,UklGRiYAAABXQVZFZm10IBAAAAABAAEAQB8AAAB9AAACABAAZGF0YQIAAAAAAA==" type="audio/wav">
+    </audio>
+    <audio id="goodSound" preload="auto">
+        <source src="data:audio/wav;base64,UklGRiYAAABXQVZFZm10IBAAAAABAAEAQB8AAAB9AAACABAAZGF0YQIAAAAAAA==" type="audio/wav">
+    </audio>
+    <audio id="normalSound" preload="auto">
+        <source src="data:audio/wav;base64,UklGRiYAAABXQVZFZm10IBAAAAABAAEAQB8AAAB9AAACABAAZGF0YQIAAAAAAA==" type="audio/wav">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
